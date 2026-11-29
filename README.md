@@ -22,6 +22,7 @@ Source for [rozmeeapps.github.io/rozmeeapps](https://rozmeeapps.github.io/rozmee
 
 ## Locket Photo Maker
 
+- [App page](https://rozmeeapps.github.io/rozmeeapps/locket-photo-maker.html): resize and print photos for lockets (SEO keywords, FAQ and app JSON-LD)
 - [Privacy policy](https://rozmeeapps.github.io/rozmeeapps/locket-photo-privacy-policy.html): used in the app and on the Google Play listing (`com.locketphoto.maker.print`). Keep it stable.
 - Support: rozmee.dev@gmail.com
 
@@ -34,8 +35,8 @@ Source for [rozmeeapps.github.io/rozmeeapps](https://rozmeeapps.github.io/rozmee
 - `assets/motioncalm/`: MotionCalm icon (SVG) and shared stylesheet (light and dark themes)
 - `hidden-settings-privacy-policy.html`, `hidden-settings-terms.html`: Hidden Settings pages
 - `assets/hidden-settings/`: Hidden Settings icon (SVG) and stylesheet (the MotionCalm stylesheet in the app's blue)
-- `locket-photo-privacy-policy.html`: Locket Photo Maker privacy policy
-- `assets/locket-photo/`: Locket Photo Maker icon (PNG) and stylesheet (the Hidden Settings stylesheet in the app's rose and gold)
+- `locket-photo-maker.html`, `locket-photo-privacy-policy.html`: Locket Photo Maker app page and privacy policy
+- `assets/locket-photo/`: Locket Photo Maker icon (PNG), screenshots (WebP), share image and stylesheet (the Hidden Settings stylesheet in the app's rose and gold)
 - `robots.txt`, `sitemap.xml`: search engine discovery
 - `404.html`: custom error page
 
