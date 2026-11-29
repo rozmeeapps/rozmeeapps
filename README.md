@@ -20,6 +20,11 @@ Source for [rozmeeapps.github.io/rozmeeapps](https://rozmeeapps.github.io/rozmee
 - [Terms & Conditions](https://rozmeeapps.github.io/rozmeeapps/hidden-settings-terms.html): used in the app. Keep it stable.
 - Support: rozmee.dev@gmail.com
 
+## Locket Photo Maker
+
+- [Privacy policy](https://rozmeeapps.github.io/rozmeeapps/locket-photo-privacy-policy.html): used in the app and on the Google Play listing (`com.locketphoto.maker.print`). Keep it stable.
+- Support: rozmee.dev@gmail.com
+
 ## Structure
 
 - `index.html`: Phone Widgets landing page (SEO metadata, JSON-LD)
@@ -29,6 +34,8 @@ Source for [rozmeeapps.github.io/rozmeeapps](https://rozmeeapps.github.io/rozmee
 - `assets/motioncalm/`: MotionCalm icon (SVG) and shared stylesheet (light and dark themes)
 - `hidden-settings-privacy-policy.html`, `hidden-settings-terms.html`: Hidden Settings pages
 - `assets/hidden-settings/`: Hidden Settings icon (SVG) and stylesheet (the MotionCalm stylesheet in the app's blue)
+- `locket-photo-privacy-policy.html`: Locket Photo Maker privacy policy
+- `assets/locket-photo/`: Locket Photo Maker icon (PNG) and stylesheet (the Hidden Settings stylesheet in the app's rose and gold)
 - `robots.txt`, `sitemap.xml`: search engine discovery
 - `404.html`: custom error page
 
@@ -45,3 +52,4 @@ python3 -m http.server 8000
 - Phone Widgets: rozmee.apps@gmail.com
 - MotionCalm: rozmee.dev@gmail.com
 - Hidden Settings: rozmee.dev@gmail.com
+- Locket Photo Maker: rozmee.dev@gmail.com
