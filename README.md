@@ -33,7 +33,8 @@ Source for [rozmeeapps.github.io/rozmeeapps](https://rozmeeapps.github.io/rozmee
 
 ## Screen Pets
 
-- [Privacy policy](https://rozmeeapps.github.io/rozmeeapps/screen-pets-privacy-policy.html): used in the app and on the Google Play listing (`com.petsonscreen.app`). Keep it stable. Covers the current version (no internet, no ads) and the planned AdMob ads and Google Play Pro subscriptions; update it before releasing those.
+- [Privacy policy](https://rozmeeapps.github.io/rozmeeapps/screen-pets-privacy-policy.html): used in the app and on the Google Play listing (`com.shimeji.petsonscreen`). Keep it stable. Covers the current version (no internet, no ads) and the planned AdMob ads and Google Play Pro subscriptions; update it before releasing those.
+- [Terms & Conditions](https://rozmeeapps.github.io/rozmeeapps/screen-pets-terms.html): used in the app (paywall and settings). Keep it stable. Includes the rules for ad unlocks and Pro subscriptions.
 - Support: rozmee.dev@gmail.com
 
 ## Structure
@@ -49,7 +50,7 @@ Source for [rozmeeapps.github.io/rozmeeapps](https://rozmeeapps.github.io/rozmee
 - `assets/locket-photo/`: Locket Photo Maker icon (PNG), screenshots (WebP), share image and stylesheet (the Hidden Settings stylesheet in the app's rose and gold)
 - `apps-updater-privacy-policy.html`: Apps Updater privacy policy
 - `assets/apps-updater/`: Apps Updater icon (SVG) and stylesheet (the Hidden Settings stylesheet in the app's indigo and violet)
-- `screen-pets-privacy-policy.html`: Screen Pets privacy policy
+- `screen-pets-privacy-policy.html`, `screen-pets-terms.html`: Screen Pets privacy policy and terms
 - `assets/screen-pets/`: Screen Pets icon (SVG) and stylesheet (the Apps Updater stylesheet in the app's violet and peach)
 - `robots.txt`, `sitemap.xml`: search engine discovery
 - `404.html`: custom error page
