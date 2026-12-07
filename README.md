@@ -31,6 +31,11 @@ Source for [rozmeeapps.github.io/rozmeeapps](https://rozmeeapps.github.io/rozmee
 - [Privacy policy](https://rozmeeapps.github.io/rozmeeapps/apps-updater-privacy-policy.html): used in the app and on the Google Play listing (`com.rozmee.apps.updatemanager`). Keep it stable.
 - Support: rozmee.dev@gmail.com
 
+## Screen Pets
+
+- [Privacy policy](https://rozmeeapps.github.io/rozmeeapps/screen-pets-privacy-policy.html): used in the app and on the Google Play listing (`com.petsonscreen.app`). Keep it stable. Covers the current version (no internet, no ads) and the planned AdMob ads and Google Play Pro subscriptions; update it before releasing those.
+- Support: rozmee.dev@gmail.com
+
 ## Structure
 
 - `index.html`: Phone Widgets landing page (SEO metadata, JSON-LD)
@@ -44,6 +49,8 @@ Source for [rozmeeapps.github.io/rozmeeapps](https://rozmeeapps.github.io/rozmee
 - `assets/locket-photo/`: Locket Photo Maker icon (PNG), screenshots (WebP), share image and stylesheet (the Hidden Settings stylesheet in the app's rose and gold)
 - `apps-updater-privacy-policy.html`: Apps Updater privacy policy
 - `assets/apps-updater/`: Apps Updater icon (SVG) and stylesheet (the Hidden Settings stylesheet in the app's indigo and violet)
+- `screen-pets-privacy-policy.html`: Screen Pets privacy policy
+- `assets/screen-pets/`: Screen Pets icon (SVG) and stylesheet (the Apps Updater stylesheet in the app's violet and peach)
 - `robots.txt`, `sitemap.xml`: search engine discovery
 - `404.html`: custom error page
 
@@ -62,3 +69,4 @@ python3 -m http.server 8000
 - Hidden Settings: rozmee.dev@gmail.com
 - Locket Photo Maker: rozmee.dev@gmail.com
 - Apps Updater: rozmee.dev@gmail.com
+- Screen Pets: rozmee.dev@gmail.com
