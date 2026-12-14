@@ -37,6 +37,11 @@ Source for [rozmeeapps.github.io/rozmeeapps](https://rozmeeapps.github.io/rozmee
 - [Terms & Conditions](https://rozmeeapps.github.io/rozmeeapps/screen-pets-terms.html): used in the app (paywall and settings). Keep it stable. Includes the rules for ad unlocks and Pro subscriptions.
 - Support: rozmee.dev@gmail.com
 
+## Lineleaf
+
+- [Privacy policy](https://rozmeeapps.github.io/rozmeeapps/lineleaf-privacy-policy.html): used on the Google Play listing (`com.lineleaf.ardrawing`). The app shows the same text in Settings. Keep the URL stable.
+- Support: rozmee.dev@gmail.com
+
 ## Structure
 
 - `index.html`: Phone Widgets landing page (SEO metadata, JSON-LD)
@@ -52,6 +57,8 @@ Source for [rozmeeapps.github.io/rozmeeapps](https://rozmeeapps.github.io/rozmee
 - `assets/apps-updater/`: Apps Updater icon (SVG) and stylesheet (the Hidden Settings stylesheet in the app's indigo and violet)
 - `screen-pets-privacy-policy.html`, `screen-pets-terms.html`: Screen Pets privacy policy and terms
 - `assets/screen-pets/`: Screen Pets icon (SVG) and stylesheet (the Apps Updater stylesheet in the app's violet and peach)
+- `lineleaf-privacy-policy.html`: Lineleaf privacy policy (English and Spanish)
+- `assets/lineleaf/`: Lineleaf icon (SVG) and stylesheet (the Screen Pets stylesheet in the app's yellow and blue)
 - `robots.txt`, `sitemap.xml`: search engine discovery
 - `404.html`: custom error page
 
