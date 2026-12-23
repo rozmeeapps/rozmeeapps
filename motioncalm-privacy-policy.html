@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f5f8f8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0e1726" media="(prefers-color-scheme: dark)">
 <title>Privacy Policy · RideMargin (MotionCalm)</title>
-<meta name="description" content="Privacy Policy for MotionCalm by Rozmee. RideMargin (MotionCalm) uses analytics, crash reporting and push notifications. Motion sensor data is processed live on your phone, and your trip log stays on your device.">
+<meta name="description" content="Privacy Policy for MotionCalm by Rozmee. RideMargin (MotionCalm) uses analytics, crash reporting, push notifications, ads by Google AdMob and an optional feedback form. Motion sensor data is processed live on your phone, and your trip log stays on your device.">
 <link rel="canonical" href="https://rozmeeapps.github.io/rozmeeapps/motioncalm-privacy-policy.html">
 <link rel="icon" href="assets/motioncalm/app-icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/motioncalm/motioncalm.css">
@@ -22,26 +22,27 @@
 <div class="doc-hero">
   <div class="eyebrow">Privacy Policy</div>
   <h1>RideMargin privacy policy</h1>
-  <p class="intro">Your trip log stays on your phone. This policy explains which technical data the app sends automatically and how Android notification controls work.</p>
-  <p class="date">Effective November 18, 2026 · Last updated November 27, 2026</p>
+  <p class="intro">Your trip log stays on your phone. This policy explains what the app sends, including for analytics, crash reports, ads and the feedback you choose to send, and how you stay in control.</p>
+  <p class="date">Effective December 24, 2026 · Last updated December 24, 2026</p>
 </div>
 
 <div class="summary" aria-label="Privacy at a glance">
   <article class="card"><span class="symbol" aria-hidden="true">⌂</span><h3>Stays on your device</h3><p>Settings and your trip log are stored only in the app's private storage. They are not included in cloud backup.</p></article>
-  <article class="card"><span class="symbol" aria-hidden="true">○</span><h3>Firebase services</h3><p>Usage analytics, crash reporting and push registration start automatically.</p></article>
+  <article class="card"><span class="symbol" aria-hidden="true">○</span><h3>Google services, explained</h3><p>Firebase helps us fix crashes and improve the app, and Google AdMob shows ads that keep it free. We never sell your personal information for money.</p></article>
   <article class="card"><span class="symbol" aria-hidden="true">✓</span><h3>Optional permissions</h3><p>You can manage overlay, notification, activity recognition and Bluetooth permissions in Android settings.</p></article>
 </div>
 
 <div class="layout">
 <nav class="toc" aria-label="Policy contents">
   <p>On this page</p>
-  <a href="#overview">Overview</a><a href="#collect">What we collect</a><a href="#device">Data on your device</a><a href="#permissions">Permissions</a><a href="#third">Third parties</a><a href="#retention">Storage &amp; deletion</a><a href="#security">Security</a><a href="#rights">Your rights</a><a href="#children">Children</a><a href="#changes">Changes</a><a href="#contact">Contact</a>
+  <a href="#overview">Overview</a><a href="#collect">What we collect</a><a href="#ads">Advertising</a><a href="#feedback">Ratings &amp; feedback</a><a href="#device">Data on your device</a><a href="#permissions">Permissions</a><a href="#third">Third parties</a><a href="#retention">Storage &amp; deletion</a><a href="#security">Security</a><a href="#rights">Your rights</a><a href="#children">Children</a><a href="#changes">Changes</a><a href="#contact">Contact</a>
 </nav>
 
 <div class="card doc" id="policy">
 <section id="overview"><span class="num">01 / OVERVIEW</span><h2>About this policy</h2>
 <p>This Privacy Policy applies to the <strong>RideMargin: Vehicle Motion Cues</strong> app for Android (also called MotionCalm, package <code>com.ridemargin.motioncues.sickness</code>) and to this website. Both are provided by Rozmee (“we”, “us”, “our”). MotionCalm is a travel-comfort app for passengers. It offers on-screen vehicle motion cues, guided breathing, a pre-trip tone, calm music, travel tips and a personal trip log.</p>
 <p>You can use the app without an account. Versions with Firebase include automatic usage analytics, crash reporting and push registration. The core passenger tools work offline. Older versions without Firebase do not send app analytics, crash reports or push registrations.</p>
+<p><strong>Which version this covers.</strong> Ads by Google AdMob, Firebase Remote Config and the in-app feedback form are being added in updates released after December 24, 2026. Versions released before that date do not contain them and do not use the advertising ID. This page describes the app with all of them included.</p>
 </section>
 
 <section id="collect"><span class="num">02 / WHAT WE COLLECT</span><h2>What connected features send</h2>
@@ -49,11 +50,35 @@
 <li><strong>Usage analytics.</strong> Google Analytics for Firebase receives app interactions such as session starts and engagement time, an app-instance identifier, app version, device model, operating system and language. Google can derive an approximate location, such as city or country, from the connection’s IP address. We use this information to understand app usage and improve the app.</li>
 <li><strong>Crash reporting.</strong> Firebase Crashlytics receives crash and app-not-responding reports, stack traces, timestamps, installation and session identifiers, app and OS versions, and device state such as available memory. This helps us reproduce errors and prioritise fixes. Automatically recorded events can give context leading up to a crash.</li>
 <li><strong>Push notifications.</strong> Firebase Cloud Messaging uses a Firebase installation identifier and a registration token to deliver messages to this copy of the app. Firebase also processes technical details about the app and device to operate delivery. Analytics may also measure notification interactions.</li>
+<li><strong>Remote settings.</strong> Firebase Remote Config lets us change settings such as which ads are switched on without an app update. It uses a Firebase installation identifier and technical details such as app version, language and country.</li>
+<li><strong>Advertising information.</strong> Your advertising ID, IP address (which shows your approximate location), device information and how you interact with ads, processed by Google AdMob (see <a href="#ads">Advertising</a>).</li>
+<li><strong>Feedback you choose to send.</strong> See <a href="#feedback">Ratings &amp; feedback</a>.</li>
 </ul>
-<p>Google receives the network address needed to connect to its services. We use these services to operate messaging, understand usage and fix faults. The app shows no ads. Advertising ID collection and ad personalisation signals are disabled in the app. We do not sell personal information.</p>
+<p>Google receives the network address needed to connect to its services. We use these services to operate messaging, understand usage and fix faults. We do not put your trip notes, comfort ratings, feedback text or email address in analytics events or crash reports. We do not sell personal information for money. Google may use advertising data to personalise ads where you allow it.</p>
 </section>
 
-<section id="device"><span class="num">03 / DATA ON YOUR DEVICE</span><h2>What the app keeps on your phone</h2>
+<section id="ads"><span class="num">03 / ADVERTISING</span><h2>Ads by Google AdMob</h2>
+<p>RideMargin is kept free by ads served by <strong>Google AdMob</strong>. These are a native ad on the Home screen and full-screen ads when you open the app, return to it, or start motion cues. Ads appear only inside the app's own screens, never over other apps, and the cue dots are hidden while a full-screen ad is open.</p>
+<p>To serve and measure ads, prevent fraud and, where you allow it, personalise them, the Google Mobile Ads SDK collects and shares with Google and its advertising partners your device's <strong>advertising ID</strong> and other device identifiers, your IP address (which can be used to estimate your approximate location), device and app information, diagnostic information, and how you interact with the app and its ads. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from apps that use its services</a>.</p>
+<ul>
+<li><strong>Consent.</strong> If you are in the European Economic Area, the UK, Switzerland or another region where the law requires it, the app shows Google's consent form before ads are requested. You can change your choice later in <strong>Settings → Ad privacy choices</strong>, which appears where this applies.</li>
+<li><strong>Your advertising ID.</strong> You can reset or delete it in your phone's settings, usually under Google → Ads or Privacy → Ads.</li>
+<li><strong>Personalised ads.</strong> You can turn these off for your Google Account in <a href="https://myadcenter.google.com/" rel="noopener">My Ad Center</a>. You will still see ads, but they will be less relevant.</li>
+<li><strong>US states.</strong> Some US state laws treat sharing data for personalised ads as a “sale” or “sharing”. You can opt out with the controls above or by contacting us.</li>
+</ul>
+<p>Motion sensor readings, your trip log, comfort ratings and notes are never used for ads.</p>
+</section>
+
+<section id="feedback"><span class="num">04 / RATINGS &amp; FEEDBACK</span><h2>When you rate the app or send feedback</h2>
+<ul>
+<li>After you start motion cues or finish a music track, the app may ask you for a star rating. You can close it. With 4 or 5 stars the app opens its Google Play page, where Google handles any review you write.</li>
+<li>With 1 to 3 stars the app opens a feedback form. <strong>Nothing from the form is sent until you submit it.</strong> We then receive your star rating, the reasons you picked, the text you wrote, your email address if you added one, and your app version, phone maker and model, and Android version.</li>
+<li>Feedback is sent over an encrypted connection to a <strong>Google Forms</strong> form that belongs to us, and Google stores the answers for us under the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. If it can't be sent, for example without a connection, the app opens your email app instead, and you decide whether to send the email.</li>
+<li>We use feedback only to fix problems, improve the app and, if you left an email address, reply to you. Please don't include sensitive information.</li>
+</ul>
+</section>
+
+<section id="device"><span class="num">05 / DATA ON YOUR DEVICE</span><h2>What the app keeps on your phone</h2>
 <div class="table-scroll"><table>
 <thead><tr><th>Data</th><th>Why</th><th>Where it lives</th></tr></thead>
 <tbody>
@@ -65,24 +90,26 @@
 <p class="callout">Your comfort ratings and notes are personal. That's why they stay only on your device, and you can delete them at any time.</p>
 </section>
 
-<section id="permissions"><span class="num">04 / PERMISSIONS</span><h2>What each permission is for</h2>
+<section id="permissions"><span class="num">06 / PERMISSIONS</span><h2>What each permission is for</h2>
 <p>Android grants internet access at installation. Features such as vehicle detection and cue overlays use additional permissions that you can manage separately.</p>
 <ul>
 <li><strong>Display over other apps.</strong> This draws the motion cue dots on top of whatever app you're using. MotionCalm only draws dots. It <strong>does not read, capture or record</strong> anything on your screen.</li>
 <li><strong>Notifications.</strong> These show the ongoing “cues are on” notification, look-up reminders, ride reminders and post-trip rating prompts. Android notification settings control whether push messages appear.</li>
 <li><strong>Physical activity</strong> (optional). This lets the app use Android's activity recognition to detect when you're riding in a vehicle, so cues can start or you get a reminder. Only the moment you enter or leave a vehicle is used, and it isn't stored except as the start of a trip in your log.</li>
 <li><strong>Nearby devices / Bluetooth</strong> (optional). This lists your paired Bluetooth devices so you can choose your car, and detects when your phone connects to it. MotionCalm does not scan for, connect to or track other devices.</li>
-<li><strong>Internet.</strong> The app connects to Google for the Firebase services described above.</li>
+<li><strong>Internet and network state.</strong> The app connects to Google for the Firebase services described above, to load ads and to send feedback you submit.</li>
+<li><strong>Advertising ID.</strong> Google uses it for ads and measurement. You can delete it in Android settings.</li>
 <li><strong>Foreground services.</strong> These keep the cues and music running reliably while you use other apps.</li>
 <li><strong>Run at startup.</strong> This turns auto-start back on after your phone restarts or the app updates, if you enabled it.</li>
 <li><strong>Vibration.</strong> This is used for gentle haptics in breathing exercises and optional reminder vibrations.</li>
 </ul>
-<p>MotionCalm does <strong>not</strong> request location, contacts, camera, microphone, photos or storage permissions.</p>
+<p>MotionCalm does <strong>not</strong> request precise or approximate location, contacts, camera, microphone, photos or storage permissions.</p>
 </section>
 
-<section id="third"><span class="num">05 / THIRD PARTIES</span><h2>Services outside the app</h2>
+<section id="third"><span class="num">07 / THIRD PARTIES</span><h2>Services outside the app</h2>
 <ul>
-<li><strong>Google Firebase and Google Analytics.</strong> Google processes the data listed above to provide analytics, crash reporting and message delivery. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and <a href="https://support.google.com/analytics/answer/6004245">Google Analytics data safeguards</a>.</li>
+<li><strong>Google Firebase and Google Analytics.</strong> Google processes the data listed above to provide analytics, crash reporting, remote settings and message delivery. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and <a href="https://support.google.com/analytics/answer/6004245">Google Analytics data safeguards</a>.</li>
+<li><strong>Google AdMob and Google Forms.</strong> Google serves the ads and stores the feedback you submit, as described in <a href="#ads">Advertising</a> and <a href="#feedback">Ratings &amp; feedback</a>. Ads you tap open the advertiser's own website or app, which has its own privacy policy.</li>
 <li><strong>Google Play services.</strong> Vehicle detection uses the Activity Recognition API in Google Play services, which runs on your device and is provided by Google. Google's handling of data in Play services is described in the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. The feature is off unless you turn it on.</li>
 <li><strong>Google Play Store.</strong> When you download the app, or tap “Rate” or “Share” inside it, the Play Store or your chosen sharing app takes over. Their own privacy policies apply.</li>
 <li><strong>Links you open.</strong> Links in the App, such as this policy and the Terms, open in your browser. Those websites have their own privacy policies.</li>
@@ -92,7 +119,7 @@
 </ul>
 </section>
 
-<section id="retention"><span class="num">06 / STORAGE &amp; DELETION</span><h2>How long data is kept, and how to delete it</h2>
+<section id="retention"><span class="num">08 / STORAGE &amp; DELETION</span><h2>How long data is kept, and how to delete it</h2>
 <p>Your local trip history stays on your phone until you delete it. Available controls include the following.</p>
 <ul>
 <li>Delete a single trip from its detail screen.</li>
@@ -101,27 +128,30 @@
 <li>Remove locally stored trips and settings by clearing the app's storage in Android settings or uninstalling the app.</li>
 </ul>
 <p>You can disable visible notifications in Android settings. Firebase registration, usage analytics and crash reporting remain active. Clearing trips or uninstalling removes local records only. Previously transmitted records follow each provider’s retention process. Analytics event-level retention depends on the property settings. Crashlytics starts removing crash traces and associated identifiers after 90 days. Firebase retains installation IDs used for messaging until deletion is requested and can take up to 180 days to remove them from live and backup systems. See <a href="https://firebase.google.com/support/privacy">Firebase retention details</a> and <a href="https://support.google.com/analytics/answer/7667196">Analytics data retention</a>.</p>
+<p><strong>Advertising data:</strong> Google keeps it for the periods described in its own policies. Uninstalling the app stops new collection but does not erase what was already sent.</p>
+<p><strong>Feedback and emails:</strong> we keep these only as long as we need them to handle your feedback and improve the app. To have yours deleted sooner, email us from the address you left, or tell us when you sent it and what it said, so we can find it.</p>
 <p><strong>Backup:</strong> MotionCalm excludes its data from Google cloud backup. Android may still copy app data during a direct device-to-device transfer that you start yourself when setting up a new phone.</p>
 </section>
 
-<section id="security"><span class="num">07 / SECURITY</span><h2>Keeping it safe</h2>
-<p>Android protects the app’s local storage. Firebase and Analytics encrypt transmitted data in transit. Use a screen lock to protect trip notes from anyone who can access your phone.</p>
+<section id="security"><span class="num">09 / SECURITY</span><h2>Keeping it safe</h2>
+<p>Android protects the app’s local storage. Feedback, usage, crash and advertising information is sent to Google over encrypted connections. Use a screen lock to protect trip notes from anyone who can access your phone.</p>
 </section>
 
-<section id="rights"><span class="num">08 / YOUR RIGHTS</span><h2>Your rights and choices</h2>
+<section id="rights"><span class="num">10 / YOUR RIGHTS</span><h2>Your rights and choices</h2>
 <p>Depending on where you live, you may have rights to access, correct, export or delete personal data and to restrict or object to processing. You can view, export and delete trip records in the app.</p>
-<p>For questions or requests about support email or data sent to our service providers, contact <a href="mailto:rozmee.dev@gmail.com">rozmee.dev@gmail.com</a>. We will explain what records we can identify and respond within the time required by law. Please do not include trip notes or other personal details in your request.</p>
+<p>Where the law asks for a legal basis, we rely on your consent (for example for personalised ads where consent is required, and for feedback you choose to send) and on our legitimate interest in keeping the app working and improving it. You can also complain to your local data protection authority.</p>
+<p>For questions or requests about feedback, support email or data sent to our service providers, contact <a href="mailto:rozmee.dev@gmail.com">rozmee.dev@gmail.com</a>. We will explain what records we can identify and respond within the time required by law. Please do not include trip notes or other personal details in your request.</p>
 </section>
 
-<section id="children"><span class="num">09 / CHILDREN</span><h2>Children's privacy</h2>
+<section id="children"><span class="num">11 / CHILDREN</span><h2>Children's privacy</h2>
 <p>MotionCalm is a general-audience app and is not directed at children under 13. If you believe a child has supplied personal information, contact Rozmee so we can investigate and address the request.</p>
 </section>
 
-<section id="changes"><span class="num">10 / CHANGES</span><h2>Changes to this policy</h2>
-<p>If a future version of MotionCalm adds features that change how data is handled, such as optional paid features or ads, we will update this policy <strong>before</strong> that version is released. Where the law requires it, we will ask for your consent. The “Last updated” date at the top shows when this policy last changed.</p>
+<section id="changes"><span class="num">12 / CHANGES</span><h2>Changes to this policy</h2>
+<p>If a future version of MotionCalm adds features that change how data is handled, such as optional paid features, we will update this policy <strong>before</strong> that version is released. Where the law requires it, we will ask for your consent. The “Last updated” date at the top shows when this policy last changed.</p>
 </section>
 
-<section id="contact"><span class="num">11 / CONTACT</span><h2>Questions?</h2>
+<section id="contact"><span class="num">13 / CONTACT</span><h2>Questions?</h2>
 <p>If you have questions about this policy or your privacy, email Rozmee and include “MotionCalm Privacy” in the subject.</p>
 <a class="contact" href="mailto:rozmee.dev@gmail.com?subject=MotionCalm%20Privacy">rozmee.dev@gmail.com ↗</a>
 </section>
