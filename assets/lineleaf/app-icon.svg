@@ -1,6 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img" aria-label="Lineleaf">
-  <rect width="108" height="108" rx="26" fill="#FFCF33"/>
-  <g transform="translate(-4.5 -4.5) scale(1.22) translate(2 1)" fill="none" stroke-width="9" stroke-linecap="round">
-    <path d="M46 46C48 72 66 70 74 34" stroke="#2A9FE0"/><path d="M18 58C26 22 44 22 46 46" stroke="#14171A"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD94A"/><stop offset="1" stop-color="#FFB70F"/></linearGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1E86C9"/><stop offset=".5" stop-color="#3DB2F2"/><stop offset="1" stop-color="#1873B0"/></linearGradient>
+<filter id="s" x="-20%" y="-20%" width="150%" height="150%"><feDropShadow dx="0" dy="9" stdDeviation="9" flood-color="#7A4B00" flood-opacity=".38"/></filter>
+<clipPath id="screen"><rect x="252" y="66" width="214" height="400" rx="22"/></clipPath>
+<g id="face">
+<path d="M142 214C126 158 128 108 148 98C170 92 198 120 216 146C242 138 270 138 296 146C314 120 342 92 364 98C384 108 386 158 370 214C394 250 398 292 380 326C358 368 308 384 256 384C204 384 154 368 132 326C114 292 118 250 142 214Z"/>
+</g>
+<g id="lines" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="15">
+<use xlink:href="#face"/><path d="M160 138C164 152 172 166 184 176M352 138C348 152 340 166 328 176"/>
+<path d="M256 150V184M228 156V178M284 156V178"/>
+<path d="M256 312C250 330 226 332 218 318M256 312C262 330 286 332 294 318"/>
+<path d="M84 272L128 280M84 316L130 308M428 272L384 280M428 316L382 308"/></g>
+<g id="dots"><ellipse cx="200" cy="262" rx="17" ry="22"/><ellipse cx="312" cy="262" rx="17" ry="22"/><path d="M240 296H272L256 314Z"/></g>
+</defs>
+<rect width="512" height="512" fill="url(#bg)"/>
+<g filter="url(#s)"><rect x="38" y="44" width="400" height="432" rx="16" fill="#FFFDF8" transform="rotate(-5 238 260)"/></g>
+<use xlink:href="#lines" stroke="#2B2A29"/><use xlink:href="#dots" fill="#2B2A29"/>
+<g filter="url(#s)"><rect x="236" y="50" width="246" height="432" rx="38" fill="#14171A"/></g>
+<g clip-path="url(#screen)"><rect x="252" y="66" width="214" height="400" fill="#E4F5FF"/>
+<use xlink:href="#face" fill="#FF9838"/><path d="M256 290C218 290 196 316 204 350C214 380 298 380 308 350C316 316 294 290 256 290Z" fill="#FFF3E2"/>
+<use xlink:href="#lines" stroke="#0A6AA6"/><use xlink:href="#dots" fill="#0A3F66"/><ellipse cx="346" cy="302" rx="20" ry="12" fill="#FF6F61" opacity=".75"/><circle cx="318" cy="254" r="6" fill="#fff"/></g>
+<g transform="translate(176 378) rotate(128)" filter="url(#s)">
+<path d="M0 0L46 -27V27Z" fill="#F6CF9C"/><path d="M0 0L18 -10.5V10.5Z" fill="#14171A"/>
+<rect x="46" y="-27" width="260" height="54" fill="url(#wood)"/><rect x="46" y="-9" width="260" height="18" fill="#6CCBFF" opacity=".75"/></g>
 </svg>
